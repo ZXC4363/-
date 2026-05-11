@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='540' viewBox='0 0 900 540'>
+<defs>
+  <linearGradient id='g' x1='0' x2='1'>
+    <stop offset='0' stop-color='#1c532d'/>
+    <stop offset='1' stop-color='#3a8b57'/>
+  </linearGradient>
+</defs>
+<rect width='900' height='540' fill='#e1f5e2'/>
+<rect x='0' y='0' width='900' height='120' fill='url(#g)'/>
+<text x='34' y='74' font-family='Segoe UI, Arial, sans-serif' font-size='42' fill='#ffffff' font-weight='700'>Природа України</text>
+<circle cx='690' cy='310' r='120' fill='#5ea9cd' stroke='#1c5b8c' stroke-width='8'/>
+<path d='M640 275c35-20 60-10 80 10-10 30-60 55-95 35-10-15-10-30 15-45z' fill='#3a8b57'/>
+<path d='M700 345c30-25 70-20 95 10-20 35-70 55-110 30-10-15-10-25 15-40z' fill='#3a8b57'/>
+<path d='M650 385c40-10 70 10 95 35-30 30-85 40-120 15-10-20-5-35 25-50z' fill='#3a8b57'/>
+<text x='34' y='170' font-family='Segoe UI, Arial, sans-serif' font-size='22' fill='#1c532d' font-weight='700'>Доступність:</text>
+<text x='34' y='205' font-family='Segoe UI, Arial, sans-serif' font-size='18' fill='#1e1e1e'>зображення має Alt-текст і може бути індексоване пошуковими системами</text>
+</svg>
